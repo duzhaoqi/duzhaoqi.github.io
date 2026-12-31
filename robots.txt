@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://www.linuxbugs.site/sitemap.xml
